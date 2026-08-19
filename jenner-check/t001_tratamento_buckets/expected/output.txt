@@ -1,0 +1,30 @@
+                                           T_BUCKETS after Tratamento_Buckets
+
+  Obs  Inicio   Fim  Categoria  Midpoint
+    1       0    30  Overnight        15
+    2      31    90  1to3M            60
+    3      91   180  3to6M           135
+    4     181   365  6to12M          270
+    5     366  1095  1to3Y           730
+
+                                           T_BUCKETS after Tratamento_Buckets
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.t_buckets
+Observations:  5
+Variables:     4
+
+Variables (in creation order):
+
+  #  Variable   Type    Len  Format  Label
+---  ---------  ----  -----  ------  -----
+  1  Inicio      Num      8          
+  2  Fim         Num      8          
+  3  Categoria  Char     12          
+  4  Midpoint    Num      8          
+
+-------------------------------------------------------------------------------
+

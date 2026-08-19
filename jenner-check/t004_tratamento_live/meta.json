@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_tratamento_live",
+  "source_file": "1_01_Tratamento_Input_AUX.sas",
+  "source_blob_sha": "5c8dce6ffc5b75a2581e85060129795629359826",
+  "source_commit": "5cecf0f02814d511ea2e4e013ef392c20bb40481",
+  "notes": "TratamentoLive macro (filters to the baseline economic scenario, parses the composite dot-separated ID_Account key with SCAN, rebuilds a zero-padded operation id with CATS/PUT, special-cases account-type 90 and the 22300 product family); definition kept verbatim, output libname changed from AUX (network drive) to WORK, called against a mock LIVE-shaped extract that exercises all four branches (scenario filter, NATUREZA=90, no-dot ID_Account, default path)."
+}

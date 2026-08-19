@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-19T09:45:00Z",
+  "_captured_run_id": "r_5bcfa0b7b1884ee5892958311f6c51a3",
+  "status": "ok",
+  "exit_code": 1,
+  "log_contains": [
+    "NOTE: Wrote work.cedido_in (2 rows, 11 columns).",
+    "NOTE: Wrote work.tomado_in (1 rows, 12 columns).",
+    "NOTE: Wrote work.t_cedencias (2 rows, 34 columns).",
+    "NOTE: Wrote work.t_tomadas (1 rows, 36 columns).",
+    "NOTE: PROC PRINT completed: 2 observations printed, 6 variables",
+    "NOTE: PROC PRINT completed: 1 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["[JENNER-ERROR", "ERROR:"]
+}

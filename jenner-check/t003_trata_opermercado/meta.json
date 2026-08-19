@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_trata_opermercado",
+  "source_file": "1_02_Tratamento_Dados.sas",
+  "source_blob_sha": "1308a4994fbc7e1b9a177243ed36509e8ad2d5d8",
+  "source_commit": "5cecf0f02814d511ea2e4e013ef392c20bb40481",
+  "notes": "Trata_OperMercado macro (standardizes the bank's CEDIDO/TOMADO money-market feeds: RENAME= source columns, translates TIPO_TAXA free text to single-letter codes, derives DURATION via INTCK); definition kept verbatim, called against mock CEDIDO/TOMADO rows built from the exact RENAME= source column names the macro reads. The KEEP= warnings in the log are the macro's own real behavior against a partial mock feed (columns it doesn't need for this test weren't fabricated), not a Jenner issue."
+}

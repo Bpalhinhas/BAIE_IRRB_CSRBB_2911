@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T09:20:00Z",
+  "_captured_run_id": "r_6aa05be826674036915d905bbea58e40",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.shock_eur (3 rows, 9 columns).",
+    "NOTE: Wrote work.shock_usd (3 rows, 9 columns).",
+    "NOTE: Table WORK.PROJECAO_SHOCKS created.",
+    "NOTE: PROC PRINT completed: 3 observations printed, 16 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

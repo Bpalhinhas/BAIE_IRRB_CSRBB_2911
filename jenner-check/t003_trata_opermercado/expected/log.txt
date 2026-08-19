@@ -1,0 +1,60 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA work.cedido_in
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 2 rows from DATALINES.
+NOTE: Wrote work.cedido_in (2 rows, 11 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.tomado_in
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 1 rows from DATALINES.
+NOTE: Wrote work.tomado_in (1 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.t_cedencias
+
+WARNING: The variable REF_TIPO_OPERACAO in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable ID_CONTRAPARTE in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable DSC_CONTRAPARTE in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable TIPOLOGIA_OPERACAO in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable CLASSE_ENTIDADE in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable DATA_INICIO in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable MATURIDADE_RESIDUAL in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable PAIS in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable STAGE in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 2 rows from work.cedido_in.
+NOTE: Wrote work.t_cedencias (2 rows, 34 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA work.t_tomadas
+
+WARNING: The variable REF_TIPO_OPERACAO in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable ID_CONTRAPARTE in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable DSC_CONTRAPARTE in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable TIPOLOGIA_OPERACAO in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable CLASSE_ENTIDADE in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable DATA_INICIO in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable MATURIDADE_RESIDUAL in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable PAIS in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable STAGE in the DROP, KEEP, or RENAME list has never been referenced.
+WARNING: The variable PATRIMONIAL in the DROP, KEEP, or RENAME list has never been referenced.
+
+NOTE: Read 1 rows from work.tomado_in.
+NOTE: Wrote work.t_tomadas (1 rows, 36 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=work.t_cedencias
+
+NOTE: PROC PRINT completed: 2 observations printed, 6 variables
+NOTE: PROC PRINT data=work.t_tomadas
+
+NOTE: PROC PRINT completed: 1 observations printed, 6 variables
