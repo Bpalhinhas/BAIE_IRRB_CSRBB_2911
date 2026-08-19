@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-19T09:30:00Z",
+  "_captured_run_id": "r_ce63a471d5684223b3120ac5fe882933",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.live_in (4 rows, 3 columns).",
+    "NOTE: Wrote WORK.T_LIVE (3 rows, 5 columns).",
+    "NOTE: PROC PRINT completed: 3 observations printed, 5 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

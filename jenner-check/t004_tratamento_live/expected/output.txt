@@ -1,0 +1,7 @@
+                                              T_LIVE after TratamentoLive
+
+  Obs         ID_Account  CONTA_BAL  ID_EconScenario  NATUREZA      ID_OPERACAO
+    1  1234567890.10.001                           1  10        123456789010001
+    2  1234567891.90.002  9000                     1  90        123456789190002
+    3  22300556677                                 1            000022300556677
+

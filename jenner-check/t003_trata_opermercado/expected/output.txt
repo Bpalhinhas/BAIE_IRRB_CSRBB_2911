@@ -1,0 +1,11 @@
+                                          T_CEDENCIAS after Trata_OperMercado
+
+  Obs  ID_OPERACAO  MOEDA  TIPO_TAXA  TAXA_JURO      DURATION  MONTANTE_CAPITAL
+    1  CED0001      EUR    F              0.035             1           1000000
+    2  CED0002      USD    Variavel      0.0425  1.2520547945            500000
+
+                                           T_TOMADAS after Trata_OperMercado
+
+  Obs  ID_OPERACAO  MOEDA  TIPO_TAXA  TAXA_JURO      DURATION  MONTANTE_CAPITAL
+    1  TOM0001      EUR    F             0.0375  0.7479452055            750000
+

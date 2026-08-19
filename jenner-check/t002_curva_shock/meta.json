@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_curva_shock",
+  "source_file": "3_01_SOTs.sas",
+  "source_blob_sha": "28746d5fa826f72bdbb8a5dcd7b28e5306547600",
+  "source_commit": "5cecf0f02814d511ea2e4e013ef392c20bb40481",
+  "notes": "AuxCalculoCurvaShock macro (builds a daily calendar then LEFT JOINs EUR/USD interest-rate shock curves onto it by day offset); definition kept verbatim, output libname changed from AUX (network drive) to WORK, called against mock EUR/USD shock-curve tables matching the macro's column contract."
+}

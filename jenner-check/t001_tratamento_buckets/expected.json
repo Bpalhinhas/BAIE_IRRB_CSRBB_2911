@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-19T09:15:00Z",
+  "_captured_run_id": "r_0f3f9a48320d44129a6fa04dc85ed0e3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote work.buckets_in (5 rows, 5 columns).",
+    "NOTE: Wrote WORK.T_BUCKETS (5 rows, 4 columns).",
+    "NOTE: PROC PRINT completed: 5 observations printed, 4 variables",
+    "NOTE: PROC CONTENTS completed: 5 observations, 4 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
